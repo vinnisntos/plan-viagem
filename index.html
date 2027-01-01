@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="color-scheme" content="light dark">
+<title>Viagem para Balneário Camboriú</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230b6f78'/><path d='M4 19q4-5 8 0t8 0 8 0' fill='none' stroke='white' stroke-width='3' stroke-linecap='round'/></svg>">
+<link rel="stylesheet" href="estilo.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<div id="erro" role="alert" hidden></div>
+<main id="painel" hidden>
+  <header>
+    <h1 id="destino"></h1>
+    <p id="resumo"></p>
+  </header>
+
+  <section class="saldo" aria-labelledby="t-saldo">
+    <h2 id="t-saldo">Na mão hoje</h2>
+    <p class="valor-principal" id="na-mao"></p>
+    <dl id="numeros"></dl>
+    <div class="regua" id="regua" role="img"><span class="previsto"></span><span class="feito"></span></div>
+    <div class="marcas" id="marcas" aria-hidden="true"></div>
+    <p class="legenda"><span><i class="amostra feito"></i>Arrecadado</span><span id="leg-previsto"><i class="amostra previsto"></i>Venda prevista (valor mínimo)</span></p>
+  </section>
+
+  <section aria-labelledby="t-metas">
+    <h2 id="t-metas">Escolha uma meta</h2>
+    <div class="metas" id="metas" role="radiogroup" aria-labelledby="t-metas"></div>
+    <div class="plano" id="plano" aria-live="polite"></div>
+  </section>
+
+  <section aria-labelledby="t-orc">
+    <h2 id="t-orc">Para onde vai o dinheiro</h2>
+    <p class="nota" id="nota-orc"></p>
+    <ul class="orcamento" id="orcamento"></ul>
+  </section>
+
+  <div class="dupla">
+    <section aria-labelledby="t-pessoas">
+      <h2 id="t-pessoas">Quem já contribuiu</h2>
+      <ul class="linhas" id="pessoas"></ul>
+    </section>
+    <section aria-labelledby="t-check">
+      <h2 id="t-check">O que falta resolver</h2>
+      <ul class="checklist" id="checklist"></ul>
+    </section>
+  </div>
+
+  <section aria-labelledby="t-mov">
+    <h2 id="t-mov">Entradas e gastos</h2>
+    <div id="movimentos"></div>
+  </section>
+
+  <section aria-labelledby="t-rot">
+    <h2 id="t-rot">Roteiro dos 5 dias</h2>
+    <ol class="roteiro" id="roteiro"></ol>
+  </section>
+
+  <footer>
+    <p>Os custos são estimativas, a confirmar com cotações. <span id="atualizado"></span></p>
+    <p><a href="https://github.com/vinnisntos/plan-viagem/edit/main/dados.json">Atualizar valores no GitHub</a></p>
+  </footer>
+</main>
+<noscript>Este painel precisa de JavaScript para mostrar os valores.</noscript>
+</body>
+</html>

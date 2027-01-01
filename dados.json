@@ -1,0 +1,57 @@
+{
+  "atualizadoEm": "2027-01-01",
+  "viagem": {
+    "destino": "Balneário Camboriú",
+    "resumo": "Agosto de 2027, 5 dias e 4 noites, 4 pessoas, de carro saindo de Sorocaba",
+    "prazo": "2027-07-31"
+  },
+  "participantes": ["Eu", "Irmã", "Pai", "Mãe"],
+  "categorias": [
+    { "id": "transporte", "nome": "Combustível e pedágios" },
+    { "id": "hospedagem", "nome": "Hospedagem" },
+    { "id": "alimentacao", "nome": "Restaurantes e alimentação" },
+    { "id": "passeios", "nome": "Passeios" },
+    { "id": "reserva", "nome": "Reserva para imprevistos" }
+  ],
+  "metas": [
+    {
+      "id": "minima",
+      "nome": "Mínima",
+      "valor": 5100,
+      "descricao": "O necessário: apartamento simples, bondinho e muito passeio gratuito.",
+      "orcamento": { "transporte": 700, "hospedagem": 1600, "alimentacao": 2000, "passeios": 300, "reserva": 500 }
+    },
+    {
+      "id": "confortavel",
+      "nome": "Confortável",
+      "valor": 8000,
+      "descricao": "Apartamento melhor, bons restaurantes, bondinho e aquário.",
+      "orcamento": { "transporte": 750, "hospedagem": 2800, "alimentacao": 3000, "passeios": 700, "reserva": 750 }
+    },
+    {
+      "id": "luxo",
+      "nome": "Luxo",
+      "valor": 10000,
+      "descricao": "Hospedagem e jantares especiais, com folga para o Beto Carrero se der vontade.",
+      "orcamento": { "transporte": 750, "hospedagem": 3400, "alimentacao": 3600, "passeios": 1350, "reserva": 900 }
+    }
+  ],
+  "aReceber": [
+    { "descricao": "Venda de um item", "quem": "Eu", "minimo": 4000, "maximo": 5000, "recebido": false }
+  ],
+  "movimentos": [],
+  "roteiro": [
+    { "titulo": "Estrada e primeira noite", "texto": "Saída cedo de Sorocaba, cerca de 600 km. Chegada à tarde e caminhada na orla da Avenida Atlântica." },
+    { "titulo": "Centro e Barra Sul", "texto": "Avenida Brasil, molhe da Barra Sul e jantar perto da orla." },
+    { "titulo": "Bondinho e Laranjeiras", "texto": "Parque Unipraias e Praia de Laranjeiras. Aquário se o tempo fechar." },
+    { "titulo": "Interpraias e Morro do Careca", "texto": "Praias da Interpraias de carro, fim de tarde no Morro do Careca e jantar de despedida." },
+    { "titulo": "Volta para casa", "texto": "Café da manhã sem pressa e estrada, com revezamento entre os dois motoristas." }
+  ],
+  "checklist": [
+    { "texto": "Vender o item", "feito": false },
+    { "texto": "Definir as datas exatas com a família", "feito": false },
+    { "texto": "Cotar e reservar a hospedagem (taxa de limpeza e garagem)", "feito": false },
+    { "texto": "Revisar o carro", "feito": false },
+    { "texto": "Conferir pedágios e preço dos ingressos", "feito": false }
+  ]
+}
